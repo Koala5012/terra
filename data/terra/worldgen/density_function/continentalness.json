@@ -1,0 +1,48 @@
+{
+"type": "spline",
+      "spline": {
+        "coordinate":"terra:erosion",
+        "points": [
+          {
+            "location": -0.8,
+            "derivative": 0,
+            "value": -1.2
+          },
+          {
+            "location": -0.7,
+            "derivative": 0,
+            "value": -1
+          },
+          {
+            "location": -0.5,
+            "derivative": 0,
+            "value": -0.35
+          },
+          {
+            "location": -0.204,
+            "derivative": 0,
+            "value": -0.189
+          },
+          {
+            "location": -0.1,
+            "derivative": 0,
+            "value": 0
+          },
+          {
+            "location": 0,
+            "derivative": 0,
+            "value": 0.5
+          },
+          {
+            "location": 0.2,
+            "derivative": 0,
+            "value": 1
+          },
+          {
+            "location": 0.3,
+            "derivative": 0,
+            "value": 1.2
+          }
+        ]
+      }
+    }

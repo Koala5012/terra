@@ -1,0 +1,90 @@
+ 
+{
+    "type": "add",
+    "argument1": {
+      "type": "spline",
+      "spline": {
+        "coordinate": {
+          "type": "minecraft:noise",
+          "noise": "terra:ocean_creator/ocean_floor",
+          "xz_scale": 0.05,
+          "y_scale": 0
+        },
+        "points": [
+          {
+            "location": -2,
+            "derivative": 0,
+            "value": -0.7
+          },
+          {
+            "location": -0.25,
+            "derivative": 0,
+            "value": -0.6
+          },
+          {
+            "location": 0.25,
+            "derivative": 0,
+            "value": -0.4
+          },
+          {
+            "location": 0.5,
+            "derivative": 0,
+            "value": -0.2
+          },
+          {
+            "location": 1,
+            "derivative": 0,
+            "value": -0.2
+          },
+          {
+            "location": 2,
+            "derivative": 0,
+            "value": -0.2
+          }
+        ]
+      }
+    },
+    "argument2": {
+      "type": "spline",
+      "spline": {
+        "coordinate": {
+          "type": "minecraft:noise",
+          "noise": "terra:ocean_creator/tectoniocity",
+          "xz_scale": 0.05,
+          "y_scale": 0
+        },
+        "points": [
+          {
+            "location": -2,
+            "derivative": 0,
+            "value": 0.2 
+          },
+          {
+            "location": -0.5,
+            "derivative": 0,
+            "value": 0.2
+          },
+          {
+            "location": -0.25,
+            "derivative": 0,
+            "value": -0.1
+          },
+          {
+            "location": 0.25,
+            "derivative": 0,
+            "value": -0.1
+          },
+          {
+            "location": 1,
+            "derivative": 0,
+            "value": -0.1
+          },
+          {
+            "location": 2,
+            "derivative": 0,
+            "value": -0.1
+          }
+        ]
+      }
+    }
+  }

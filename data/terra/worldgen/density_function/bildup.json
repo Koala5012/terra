@@ -1,0 +1,91 @@
+  {
+    "type": "minecraft:add",
+    "argument1": {
+        "type": "mul",
+        "argument1":{
+              "type": "spline",
+              "spline": {
+                "coordinate": "terra:ocean",
+                "points": [
+                  {
+                    "location": -2,
+                    "derivative": 0,
+                    "value": 0
+                  },
+                  {
+                    "location": -1,
+                    "derivative": 0,
+                    "value": 0
+                  },  
+                  {
+                    "location": -0.5,
+                    "derivative": 0,
+                    "value": 0
+                  },                  
+                  {
+                    "location": -0.35,
+                    "derivative": 0,
+                    "value": 1
+                  },        
+                  {
+                    "location": -0.2,
+                    "derivative": 0,
+                    "value": 1
+                  },
+                  {
+                    "location": 0,
+                    "derivative": 0,
+                    "value": 1
+                  },
+                  {
+                    "location": 2,
+                    "derivative": 0,
+                    "value": 1
+                  }
+                ]
+              }
+            },
+        "argument2": {
+            "type": "spline",
+            "spline": {
+              "coordinate": {
+                "type": "minecraft:shifted_noise",
+                "noise": "terra:ocean_creator/continentalness",
+                "xz_scale": 0.1,
+                "y_scale": 0,
+                "shift_x": 10,
+                "shift_y": 0,
+                "shift_z": 10
+              },
+              "points": [
+                {
+                  "location": -2,
+                  "derivative": 0,
+                  "value": 0
+                },
+                {
+                  "location": 0,
+                  "derivative": 0,
+                  "value": 0.1
+                },
+                {
+                  "location": 0.5,
+                  "derivative": 0,
+                  "value": 0.15
+                },
+                {
+                  "location": 1,
+                  "derivative": 0,
+                  "value": 0.2
+                },
+                {
+                  "location": 2,
+                  "derivative": 0,
+                  "value": 0.2
+                }
+              ]
+            }
+          }
+          },
+    "argument2": "terra:ocean"
+}
